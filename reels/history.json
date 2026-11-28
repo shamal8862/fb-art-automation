@@ -1365,5 +1365,26 @@
   "status": "posted",
   "video_id": "1468120517992060",
   "ig_media_id": "18192661429417835"
+ },
+ {
+  "title": "Hourglass",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "script failed fact-check three times",
+  "date": "2026-11-28T18:38:13.834372+00:00"
+ },
+ {
+  "title": "Circe",
+  "pillar": "myth",
+  "art": [
+   "File:Woodcut illustration of Circe and Odysseus with men transformed into animals - Penn Provenance Project.jpg",
+   "File:George Romney, Emma Hart, Lady Hamilton as Circe, 1782 at Waddesdon Manor.jpg",
+   "File:Circe Offering the Cup to Odysseus.jpg",
+   "File:Circe Invidiosa - John William Waterhouse.jpg",
+   "File:G.B.Trotti Circe.jpg"
+  ],
+  "date": "2026-11-28T18:43:22.374119+00:00",
+  "status": "posted",
+  "video_id": "1146450628249040"
  }
 ]
