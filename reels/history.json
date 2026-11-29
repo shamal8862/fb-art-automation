@@ -1388,5 +1388,33 @@
   "video_id": "1146450628249040",
   "ig_attempts": 1,
   "ig_media_id": "18103938977435122"
+ },
+ {
+  "title": "Hypatia",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In ancient Alexandria, a remarkable woman walked the streets",
+  "date": "2026-11-29T02:32:01.005658+00:00"
+ },
+ {
+  "title": "Sundial",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Long before mechanical clocks existed, humanity learned to t",
+  "date": "2026-11-29T02:32:57.835417+00:00"
+ },
+ {
+  "title": "Penelope",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Her cunning scheme was finally exposed when a slave named Me",
+  "date": "2026-11-29T02:36:27.637532+00:00"
+ },
+ {
+  "title": "Eureka (word)",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Overjoyed, he reportedly ran naked through the streets of Sy",
+  "date": "2026-11-29T02:38:03.905006+00:00"
  }
 ]
