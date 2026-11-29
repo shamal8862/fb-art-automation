@@ -1431,5 +1431,28 @@
   "status": "posted",
   "video_id": "2618301525284958",
   "ig_media_id": "17979342402177693"
+ },
+ {
+  "title": "Argus Panoptes",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-11-29T18:33:53.543625+00:00"
+ },
+ {
+  "title": "Galileo affair",
+  "pillar": "history",
+  "art": [
+   "File:Justus Sustermans - Portrait of Galileo Galilei (Uffizi).jpg",
+   "File:Sidereus, nuncius magna longeqve admirabilia spectacula... Wellcome L0072634.jpg",
+   "File:Galileo Donato.jpg",
+   "File:Galileos Dialogue Title Image.png",
+   "File:Pietro da Cortona, Portrait of Pope Urban VIII.jpg",
+   "File:Galileo facing the Roman Inquisition.jpg"
+  ],
+  "date": "2026-11-29T18:48:19.691945+00:00",
+  "status": "posted",
+  "video_id": "1452408826523594",
+  "ig_media_id": "17911496304334628"
  }
 ]
