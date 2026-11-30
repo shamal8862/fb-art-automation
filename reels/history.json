@@ -1454,5 +1454,35 @@
   "status": "posted",
   "video_id": "1452408826523594",
   "ig_media_id": "17911496304334628"
+ },
+ {
+  "title": "Glasses",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine trying to read a book while holding a heavy sphere o",
+  "date": "2026-11-30T02:32:11.393607+00:00"
+ },
+ {
+  "title": "Sword of Damocles",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: But directly above the throne, Dionysius suspended a sharp s",
+  "date": "2026-11-30T02:35:02.747120+00:00"
+ },
+ {
+  "title": "Tycho Brahe",
+  "pillar": "history",
+  "art": [
+   "File:Tycho Brahe. Line engraving by P. Kilian (?). Wellcome V0000748.jpg",
+   "File:Tycho Brahe 0111.png",
+   "File:Illustreret Tidende 1860 - Tycho Brahe.png",
+   "File:Tycho observing 1572 supernova.jpg",
+   "File:Uraniborg main building.jpg",
+   "File:Portrait Confused With Johannes Kepler 1610.jpg"
+  ],
+  "date": "2026-11-30T02:37:50.778519+00:00",
+  "status": "posted",
+  "video_id": "1825611485314121",
+  "ig_media_id": "18115820773887450"
  }
 ]
