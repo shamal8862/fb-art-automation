@@ -1507,5 +1507,33 @@
   "status": "posted",
   "video_id": "1686174796224274",
   "ig_media_id": "18117754943158660"
+ },
+ {
+  "title": "Isaac Newton",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine being so small at birth that you could fit inside a ",
+  "date": "2026-11-30T18:34:20.773029+00:00"
+ },
+ {
+  "title": "Paper money",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: By the Song dynasty, the government began issuing these pape",
+  "date": "2026-11-30T18:40:45.207960+00:00"
+ },
+ {
+  "title": "Janus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: His name gave us the Latin word for door, ianua, which event",
+  "date": "2026-11-30T18:57:21.067314+00:00"
+ },
+ {
+  "title": "Kite experiment",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-11-30T19:05:12.644050+00:00"
  }
 ]
