@@ -1484,5 +1484,28 @@
   "status": "posted",
   "video_id": "1825611485314121",
   "ig_media_id": "18115820773887450"
+ },
+ {
+  "title": "Printing press",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: When early authorities tried to censor these new books, prin",
+  "date": "2026-11-30T08:44:49.736381+00:00"
+ },
+ {
+  "title": "Gordian Knot",
+  "pillar": "myth",
+  "art": [
+   "File:Alexander cuts the Gordian Knot.jpg",
+   "File:PSM V18 D470 Ancient roman farm kart and oxen.jpg",
+   "File:Alexander cutting the Gordian knot by Andre Castaigne (1898-1899).jpg",
+   "File:Giovanni Paolo Panini - Alexander the Great Cutting the Gordian Knot - Walters 37516.jpg",
+   "File:Ancient Greek Chariot by a Yakovlev 1911.jpg",
+   "File:Marzio di Colantonio - Alexander the Great in His Conquest of Asia - Walters 37617.jpg"
+  ],
+  "date": "2026-11-30T08:50:37.586092+00:00",
+  "status": "posted",
+  "video_id": "1686174796224274",
+  "ig_media_id": "18117754943158660"
  }
 ]
