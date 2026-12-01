@@ -1552,5 +1552,40 @@
   "video_id": "1128002960291196",
   "ig_attempts": 1,
   "ig_media_id": "18203881873376286"
+ },
+ {
+  "title": "Ragnarök",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Yet the twist is that the world will rise again, cleansed an",
+  "date": "2026-12-01T10:40:06.678883+00:00"
+ },
+ {
+  "title": "War of the currents",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: As alternating current rapidly spread, a fierce media furor ",
+  "date": "2026-12-01T10:42:11.721175+00:00"
+ },
+ {
+  "title": "Postage stamp",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Before the humble postage stamp, the unfortunate recipient h",
+  "date": "2026-12-01T10:42:42.672584+00:00"
+ },
+ {
+  "title": "Yggdrasil",
+  "pillar": "myth",
+  "art": [
+   "File:Reproduction of print showing Cosmic ash tree LCCN2007686360.jpg",
+   "File:Om Yggdrasil by Frølich.jpg",
+   "File:A wolverine (glutton) is sitting on a dead tree branch in th Wellcome V0020736.jpg",
+   "File:Nornir by Pietsch.jpg",
+   "File:Odin's Self-sacrifice by Collingwood.jpg"
+  ],
+  "date": "2026-12-01T10:48:31.878441+00:00",
+  "status": "posted",
+  "video_id": "1175380505142464"
  }
 ]
