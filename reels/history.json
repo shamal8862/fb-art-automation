@@ -1657,5 +1657,34 @@
   "status": "posted",
   "video_id": "29209641975371063",
   "ig_media_id": "18394935334224225"
+ },
+ {
+  "title": "Vasa (ship)",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine building the world's most powerful warship, only for",
+  "date": "2026-12-02T18:34:46.387711+00:00"
+ },
+ {
+  "title": "Rubber duck",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Later in the nineteen-forties, sculptor Peter Ganine patente",
+  "date": "2026-12-02T18:38:25.648074+00:00"
+ },
+ {
+  "title": "Loki",
+  "pillar": "myth",
+  "art": [
+   "File:Louis Huard - The Punishment of Loki.jpg",
+   "File:Baldr dead by Eckersberg.jpg",
+   "File:Eckersberg, CW - Loke og Sigyn - 1810.jpg",
+   "File:Loki and Sigyn by Gebhardt.jpg",
+   "File:Johannes gehrts ragnarok mindre.JPG",
+   "File:Loki and Dvalin.jpg"
+  ],
+  "date": "2026-12-02T18:44:26.416741+00:00",
+  "status": "posted",
+  "video_id": "1089412550771555"
  }
 ]
