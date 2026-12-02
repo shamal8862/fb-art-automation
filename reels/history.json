@@ -1602,6 +1602,44 @@
   ],
   "date": "2026-12-01T18:40:19.500203+00:00",
   "status": "posted",
-  "video_id": "2191557541442080"
+  "video_id": "2191557541442080",
+  "ig_attempts": 1,
+  "ig_media_id": "18403448503160342"
+ },
+ {
+  "title": "Penny Black",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine a world where the person receiving a letter paid for",
+  "date": "2026-12-02T02:32:52.137015+00:00"
+ },
+ {
+  "title": "Fenrir",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Only the god Týr stepped forward, losing his right hand when",
+  "date": "2026-12-02T02:35:34.825006+00:00"
+ },
+ {
+  "title": "The Crystal Palace",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: A head gardener once designed a glass palace on a piece of p",
+  "date": "2026-12-02T02:36:23.561245+00:00"
+ },
+ {
+  "title": "Teddy bear",
+  "pillar": "origin",
+  "art": [
+   "File:Steiff Teddy Bear.jpg",
+   "File:Theodore Roosevelt Hunting Colorado.jpg",
+   "File:All Bears Look Alike To Him.jpg",
+   "File:Steiff Teddy Bear - DPLA - a719f31a8e90ddeea821508f9500099c (page 4).jpg",
+   "File:Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg"
+  ],
+  "date": "2026-12-02T02:39:02.921346+00:00",
+  "status": "posted",
+  "video_id": "1621477546674042",
+  "ig_media_id": "17907652917607778"
  }
 ]
