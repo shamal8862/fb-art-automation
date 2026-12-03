@@ -1685,6 +1685,36 @@
   ],
   "date": "2026-12-02T18:44:26.416741+00:00",
   "status": "posted",
-  "video_id": "1089412550771555"
+  "video_id": "1089412550771555",
+  "ig_attempts": 1,
+  "ig_media_id": "17956929552297886"
+ },
+ {
+  "title": "Mary Rose",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Tragically, she sank off Spithead in the Solent, and the pre",
+  "date": "2026-12-03T10:36:43.689298+00:00"
+ },
+ {
+  "title": "Kaleidoscope",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-03T10:37:13.877813+00:00"
+ },
+ {
+  "title": "Odin",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-03T10:39:54.045559+00:00"
+ },
+ {
+  "title": "Great Chicago Fire",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-03T10:40:03.143659+00:00"
  }
 ]
