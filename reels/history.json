@@ -1716,5 +1716,21 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-03T10:40:03.143659+00:00"
+ },
+ {
+  "title": "Magic lantern",
+  "pillar": "origin",
+  "art": [
+   "File:Illustration of a magic lantern from “Ars Magna Lucis et Umbrae”.jpg",
+   "File:Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg",
+   "File:Slides, magic lantern (AM 1994.128-1).jpg",
+   "File:Portret van Christiaan Huygens, RP-P-BI-7524.jpg",
+   "File:Grand dessein d’Henri IV (château du Louvre), vers 1600-1615.jpg",
+   "File:Projection detail, from- The tea-tax-tempest, or the Anglo-American revolution LCCN97515166 (cropped) (cropped).jpg"
+  ],
+  "date": "2026-12-03T15:21:03.692333+00:00",
+  "status": "posted",
+  "video_id": "29298905403082944",
+  "ig_media_id": "18117633806207083"
  }
 ]
