@@ -1789,5 +1789,34 @@
   "status": "posted",
   "video_id": "1937176514198962",
   "ig_media_id": "18125096405288209"
+ },
+ {
+  "title": "Black Death",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Remarkably, those who lived through the fourteenth-century p",
+  "date": "2026-12-04T18:32:49.567061+00:00"
+ },
+ {
+  "title": "Advent calendar",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Demand exploded overnight, leading to special American desig",
+  "date": "2026-12-04T18:34:48.644978+00:00"
+ },
+ {
+  "title": "Sleipnir",
+  "pillar": "myth",
+  "art": [
+   "File:The Vikings. Odin Riding his Eight Legs Horse, Sleipnir.jpg",
+   "File:SÁM 66, 80v, Odin on Sleipnir.jpg",
+   "File:Loki and Svadilfari by Hardy.jpg",
+   "File:Odin rides to Hel.jpg",
+   "File:Tjängvide bildsten - Historiska museet - 108203 HST - 14081 (cropped).jpg",
+   "File:The Stranger advises Sigurd how to choose his Horse by J. C. Dollman.jpg"
+  ],
+  "date": "2026-12-04T18:39:15.328805+00:00",
+  "status": "posted",
+  "video_id": "1509035247804389"
  }
 ]
