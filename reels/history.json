@@ -1732,5 +1732,33 @@
   "status": "posted",
   "video_id": "29298905403082944",
   "ig_media_id": "18117633806207083"
+ },
+ {
+  "title": "Valhalla",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine a golden hall in Asgard whose roof is thatched entir",
+  "date": "2026-12-04T02:32:33.442505+00:00"
+ },
+ {
+  "title": "Johnstown Flood",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In May 1889, a luxury mountain lake in Pennsylvania turned i",
+  "date": "2026-12-04T02:35:25.266366+00:00"
+ },
+ {
+  "title": "Zoetrope",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Before cinema illuminated silver screens, a simple spinning ",
+  "date": "2026-12-04T02:38:46.202660+00:00"
+ },
+ {
+  "title": "Valkyrie",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Norse poetry describes them in striking guises—sometimes as ",
+  "date": "2026-12-04T02:41:59.701173+00:00"
  }
 ]
