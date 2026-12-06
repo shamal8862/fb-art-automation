@@ -1925,5 +1925,34 @@
   "status": "skipped",
   "reason": "no suitable art for: In eighteenth-century London, an overwhelming craze for gin ",
   "date": "2026-12-06T07:53:35.434471+00:00"
+ },
+ {
+  "title": "Morris dance",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Picture a troupe of English folk dancers wearing bell pads o",
+  "date": "2026-12-06T10:32:45.399152+00:00"
+ },
+ {
+  "title": "Bifröst",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-06T10:32:58.929243+00:00"
+ },
+ {
+  "title": "Post-mortem photography",
+  "pillar": "history",
+  "art": [
+   "File:An elderly man after his death. Wellcome L0041035.jpg",
+   "File:So-called Portrait of Portrait of Elisabeth Christine of Brunswick-Wolfenbüttel in a mourning dress.jpg",
+   "File:Mary Ann Meade c. 1824–1903.jpg",
+   "File:Post-mortem-infant-by-Facchinelli-c1890.png",
+   "File:William Hodges - A View of the City of Benares - B1978.43.1801 - Yale Center for British Art.jpg"
+  ],
+  "date": "2026-12-06T10:54:12.084251+00:00",
+  "status": "posted",
+  "video_id": "1663010655000837",
+  "ig_media_id": "17921871447538273"
  }
 ]
