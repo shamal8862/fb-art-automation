@@ -2008,5 +2008,28 @@
   "status": "posted",
   "video_id": "2359238064863197",
   "ig_media_id": "18227883016340134"
+ },
+ {
+  "title": "Draugr",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: In Norwegian folklore, a sea draugr appeared in sea clothes,",
+  "date": "2026-12-07T18:31:57.719289+00:00"
+ },
+ {
+  "title": "Hatshepsut",
+  "pillar": "history",
+  "art": [
+   "File:Ancient Egypt Head of Queen Hatshepsut (or Pharaoh Thutmose III), New Kingdom, 18th Dyn., c. 1475-1450 BC (28132692494).jpg",
+   "File:Statue Useramen 42118 Legrain.png",
+   "File:Head of a Sphinx of Hatshepsut.jpg",
+   "File:Égypte, Vallée des Rois, Deir el-Bahari, Temple funéraire d'Hatchepsout vu de la mongolfière (49992698696).jpg",
+   "File:Theban region, Temple Complex of Amon in Karnak, Temple of Amun, photo 5 of 46 - Archivio fotografico Museo Egizio, Turin C01157.jpg",
+   "File:Egyptian - Fragment of a Tomb Relief - Walters 2286.jpg"
+  ],
+  "date": "2026-12-07T18:35:44.948438+00:00",
+  "status": "posted",
+  "video_id": "1968444120784585",
+  "ig_media_id": "17908493973606802"
  }
 ]
