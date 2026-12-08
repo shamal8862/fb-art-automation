@@ -2081,6 +2081,36 @@
   ],
   "date": "2026-12-08T10:51:55.443393+00:00",
   "status": "posted",
-  "video_id": "2423108744892049"
+  "video_id": "2423108744892049",
+  "ig_attempts": 1,
+  "ig_media_id": "18121156855807158"
+ },
+ {
+  "title": "Mechanical Turk",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In 1770, an inventor presented an extraordinary machine that",
+  "date": "2026-12-08T18:37:10.553805+00:00"
+ },
+ {
+  "title": "Gargoyle",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-08T18:48:31.748366+00:00"
+ },
+ {
+  "title": "Ra",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine a god with golden flesh, silver bones, and hair of l",
+  "date": "2026-12-08T18:51:21.196560+00:00"
+ },
+ {
+  "title": "Piltdown Man",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: It was hailed as the most important archaeological discovery",
+  "date": "2026-12-08T18:54:07.975458+00:00"
  }
 ]
