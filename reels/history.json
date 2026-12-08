@@ -2112,5 +2112,27 @@
   "status": "skipped",
   "reason": "no suitable art for: It was hailed as the most important archaeological discovery",
   "date": "2026-12-08T18:54:07.975458+00:00"
+ },
+ {
+  "title": "Green Man",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Yet historians found no evidence for a pagan god; instead, e",
+  "date": "2026-12-08T23:38:52.054892+00:00"
+ },
+ {
+  "title": "Anubis",
+  "pillar": "myth",
+  "art": [
+   "File:Opening of the mouth ceremony (cropped).jpg",
+   "File:Theban region, Valley of the Queens, QV 44, Tomb of Khaemwaset, 1903, photo 29 of 40 - Archivio fotografico Museo Egizio, Turin C00767.jpg",
+   "File:Book of the Dead of Hunefer sheet 5.jpg",
+   "File:The Sacred Books and Early Literature of the East, vol. 2, pg. 208-209, Anubis.jpg",
+   "File:BD Weighing of the Heart.jpg",
+   "File:Roman statue of Anubis, Gregorian Egyptian Museum, Vatican Museums.jpg"
+  ],
+  "date": "2026-12-08T23:41:30.013077+00:00",
+  "status": "posted",
+  "video_id": "1801501901141012"
  }
 ]
