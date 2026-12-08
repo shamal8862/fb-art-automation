@@ -2031,5 +2031,34 @@
   "status": "posted",
   "video_id": "1968444120784585",
   "ig_media_id": "17908493973606802"
+ },
+ {
+  "title": "Fireworks",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: By the Song dynasty, makers used rolled paper tubes filled w",
+  "date": "2026-12-08T02:17:50.121861+00:00"
+ },
+ {
+  "title": "Kraken",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Its name comes from an Old Norse word for a crooked tree or ",
+  "date": "2026-12-08T02:20:03.869278+00:00"
+ },
+ {
+  "title": "Cleopatra",
+  "pillar": "history",
+  "art": [
+   "File:Cleopatra, Roman copy of 4th century BC original, Marble, Alexandria from Schliemann Collection, Neues Museum, Berlin (8169157190).jpg",
+   "File:Silver tetradrachm obverse Alexander the Great CdM Paris FG718.jpg",
+   "File:Drawing for a Book Illustration--Cleopatra MET DP808744.jpg",
+   "File:Pharaoh and two heads, two-sided relief, Egypt, Late Period to Ptolemaic Period, 26th Dynasty to Ptolemaic Dynasty, 664-32 BCE - Nelson-Atkins Museum of Art - DSC08138.JPG",
+   "File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+  ],
+  "date": "2026-12-08T02:22:38.318306+00:00",
+  "status": "posted",
+  "video_id": "1338858568381579",
+  "ig_media_id": "18102221093393212"
  }
 ]
