@@ -2136,5 +2136,28 @@
   "video_id": "1801501901141012",
   "ig_attempts": 1,
   "ig_media_id": "17958982683038147"
+ },
+ {
+  "title": "Cardiff Giant",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-09T10:34:11.045257+00:00"
+ },
+ {
+  "title": "Labyrinth",
+  "pillar": "origin",
+  "art": [
+   "File:Labyrinth Garden.jpg",
+   "File:Fresco of Daedalus presenting wooden cow to Queen Pasiphae of Crete, House of the Vettii, Pompeii.jpg",
+   "File:Theseus victor of the Minotaur - Charles-Édouard Chaise.jpg",
+   "File:Greek ISLANDS off CARIA, Rhodos. Rhodes - AR Didrachm ca 305-275 BC nVF - MA-Shops.jpg",
+   "File:Cable pattern mosaic, British Museum.jpg",
+   "File:Kamara, ruins.jpg"
+  ],
+  "date": "2026-12-09T10:37:04.233122+00:00",
+  "status": "posted",
+  "video_id": "1038062712672561",
+  "ig_media_id": "18125766424983906"
  }
 ]
