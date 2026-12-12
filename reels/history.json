@@ -2311,5 +2311,34 @@
   "status": "posted",
   "video_id": "1477611184461592",
   "ig_media_id": "18125023175073339"
+ },
+ {
+  "title": "Prometheus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine suffering eternal torment simply for giving warmth t",
+  "date": "2026-12-12T18:31:26.554167+00:00"
+ },
+ {
+  "title": "OK",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: It has been called the most frequently spoken word on the pl",
+  "date": "2026-12-12T18:32:09.826068+00:00"
+ },
+ {
+  "title": "Evil eye",
+  "pillar": "origin",
+  "art": [
+   "File:John Phillip - The Evil Eye (1859).jpg",
+   "File:Eye idol MET DP224747.jpg",
+   "File:Statues of ancient historians ramp Austrian Parliament Vienna.jpg",
+   "File:Nazar Beads İn Turkey.jpg",
+   "File:An amuletic necklace of glass beads Wellcome L0035539.jpg"
+  ],
+  "date": "2026-12-12T18:34:36.736093+00:00",
+  "status": "posted",
+  "video_id": "1188567760316253",
+  "ig_media_id": "18141084496710073"
  }
 ]
