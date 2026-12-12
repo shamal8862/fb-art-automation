@@ -2289,5 +2289,27 @@
   "status": "posted",
   "video_id": "1185385333990024",
   "ig_media_id": "18106774544632011"
+ },
+ {
+  "title": "Curse of the pharaohs",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Carter himself firmly dismissed all talk of curses as tommy-",
+  "date": "2026-12-12T10:37:09.651122+00:00"
+ },
+ {
+  "title": "Statue of Zeus at Olympia",
+  "pillar": "history",
+  "art": [
+   "File:Reconstruction drawing of the Temple of Zeus, Olympia, Greece (04).jpg",
+   "File:Fischer von Erlach Architektur 002.jpg",
+   "File:Wall painting - Zeus crowned by Nike - Pompeii (VI 9 6) - Napoli MAN 9551.jpg",
+   "File:Caligula - MET - 14.37.jpg",
+   "File:Archaeological Site of Ancient Olympia - 6.jpg"
+  ],
+  "date": "2026-12-12T10:45:13.418778+00:00",
+  "status": "posted",
+  "video_id": "1477611184461592",
+  "ig_media_id": "18125023175073339"
  }
 ]
