@@ -2414,5 +2414,34 @@
   "status": "posted",
   "video_id": "1453893453253935",
   "ig_media_id": "18133317961863350"
+ },
+ {
+  "title": "War of the Bucket",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Did a stolen wooden bucket really start a deadly war in medi",
+  "date": "2026-12-14T02:31:34.460403+00:00"
+ },
+ {
+  "title": "Black cat",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Today, shelter surveys show black cats are the least likely ",
+  "date": "2026-12-14T02:34:48.551221+00:00"
+ },
+ {
+  "title": "Midas",
+  "pillar": "myth",
+  "art": [
+   "File:Midas gold2.jpg",
+   "File:Sébastien Bourdon - Midas Returns Silenus to Bacchus - Hermitage.jpg",
+   "File:Midas gold.jpg",
+   "File:House of the Arches Pompeii 19th century drawing by Geremia Discanno of wall painting from south wall of room (i) depicting Dionysus discovering Ariadne.jpg",
+   "File:Midas à la source du fleuve Pactole, par Nicolas Poussin.jpg"
+  ],
+  "date": "2026-12-14T02:39:18.930692+00:00",
+  "status": "posted",
+  "video_id": "2666847513753094",
+  "ig_media_id": "18016080137989883"
  }
 ]
