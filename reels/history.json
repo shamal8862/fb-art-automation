@@ -2639,5 +2639,26 @@
   "status": "skipped",
   "reason": "no suitable art for: Hung over cradleboards, these webs were made to catch any ha",
   "date": "2026-12-16T10:50:15.288938+00:00"
+ },
+ {
+  "title": "Merlin",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: King Arthur’s greatest wizard was not an ancient legend, but",
+  "date": "2026-12-16T18:34:27.887034+00:00"
+ },
+ {
+  "title": "Great Pyramid of Giza",
+  "pillar": "history",
+  "art": [
+   "File:Lepsius-Expedition-Cheops-Pyramide (full).jpg",
+   "File:Pyramids of Giza.png",
+   "File:Plate 12 - Great Chamber in the interior of the Pyramid illustration from the kings tombs in Thebes by Giovanni Battista Belzoni (1778-1823) from Plates illustrative of the researches and operations in Egypt and Nubia (1820).jpg",
+   "File:Great Chamber in the second pyramid of Gizeh.jpg",
+   "File:Entrance to the Pyramid of Cheops (1878) - TIMEA.jpg"
+  ],
+  "date": "2026-12-16T18:43:38.193167+00:00",
+  "status": "posted",
+  "video_id": "1152276807782430"
  }
 ]
