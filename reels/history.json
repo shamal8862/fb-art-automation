@@ -2583,5 +2583,33 @@
   "status": "skipped",
   "reason": "no suitable art for: Even at the White House, a visiting ambassador once grabbed ",
   "date": "2026-12-16T02:36:57.793725+00:00"
+ },
+ {
+  "title": "Year Without a Summer",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In June 1816, people across North America and Europe waited ",
+  "date": "2026-12-16T06:01:51.924197+00:00"
+ },
+ {
+  "title": "April Fools' Day",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-16T06:05:59.311037+00:00"
+ },
+ {
+  "title": "Cerberus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Meet the legendary hound of Hades who guards the gates of th",
+  "date": "2026-12-16T06:07:27.916365+00:00"
+ },
+ {
+  "title": "Tunguska event",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: On a midsummer morning in 1908, Central Siberia suddenly eru",
+  "date": "2026-12-16T06:10:23.494310+00:00"
  }
 ]
