@@ -2662,5 +2662,42 @@
   "video_id": "1152276807782430",
   "ig_attempts": 1,
   "ig_media_id": "18117244010268816"
+ },
+ {
+  "title": "Great Fire of London",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Despite proposals for a radical redesign, London was rebuilt",
+  "date": "2026-12-17T02:39:41.690515+00:00"
+ },
+ {
+  "title": "Tooth fairy",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Have you ever wondered where the tooth fairy actually came f",
+  "date": "2026-12-17T02:45:01.297829+00:00"
+ },
+ {
+  "title": "Labours of Hercules",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Did you know the mighty Hercules acquired his supernatural s",
+  "date": "2026-12-17T02:46:30.004904+00:00"
+ },
+ {
+  "title": "Totem pole",
+  "pillar": "origin",
+  "art": [
+   "File:Ketchikan, AK - Totem Heritage Center 03 - Haida and Tlingit totem poles.jpg",
+   "File:Ketchican totem pole 2.jpg",
+   "File:Emily Carr - Totem Pole - illustration-from-carrs-alaska-journal-1907.jpg",
+   "File:Ye Olde Curiosity Shop totem pole pins - illustration only.jpg",
+   "File:A Totem Pole in front of the Totem Heritage Center, Ketchikan, Alaska.jpg",
+   "File:Urfa museum Totem sept 2019 4886.jpg"
+  ],
+  "date": "2026-12-17T02:58:45.237299+00:00",
+  "status": "posted",
+  "video_id": "1819387793529221",
+  "ig_media_id": "18175421341461856"
  }
 ]
