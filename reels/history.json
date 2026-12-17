@@ -2727,5 +2727,33 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-17T10:41:08.468639+00:00"
+ },
+ {
+  "title": "Holy Grail",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: You likely picture the Holy Grail as a sacred chalice, but i",
+  "date": "2026-12-17T18:01:37.918836+00:00"
+ },
+ {
+  "title": "Easter Island",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Deep in the Pacific Ocean sits one of the most remote inhabi",
+  "date": "2026-12-17T18:10:06.724100+00:00"
+ },
+ {
+  "title": "Scarecrow",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Have you ever wondered why we dress bundles of old clothes t",
+  "date": "2026-12-17T18:20:45.796362+00:00"
+ },
+ {
+  "title": "Lady of the Lake",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: We all know the mysterious hand rising from the water with K",
+  "date": "2026-12-17T18:26:32.761240+00:00"
  }
 ]
