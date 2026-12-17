@@ -2699,5 +2699,33 @@
   "status": "posted",
   "video_id": "1819387793529221",
   "ig_media_id": "18175421341461856"
+ },
+ {
+  "title": "Mistletoe",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-17T10:34:43.034545+00:00"
+ },
+ {
+  "title": "Odysseus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-17T10:34:50.862788+00:00"
+ },
+ {
+  "title": "Piñata",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Smash open a party piñata today, and you might think it is p",
+  "date": "2026-12-17T10:38:29.632711+00:00"
+ },
+ {
+  "title": "Polyphemus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-17T10:41:08.468639+00:00"
  }
 ]
