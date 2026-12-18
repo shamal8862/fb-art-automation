@@ -2770,5 +2770,33 @@
   "status": "posted",
   "video_id": "1022545727081684",
   "ig_media_id": "18137037100827882"
+ },
+ {
+  "title": "Weather vane",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Have you ever wondered why weather vanes so often feature a ",
+  "date": "2026-12-18T02:33:37.528097+00:00"
+ },
+ {
+  "title": "Banshee",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Folklore held that she only visited ancient native families,",
+  "date": "2026-12-18T02:39:53.449837+00:00"
+ },
+ {
+  "title": "Dancing mania",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine a sudden urge to dance that you could not stop.",
+  "date": "2026-12-18T02:44:09.500117+00:00"
+ },
+ {
+  "title": "Lighthouse",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Long ago, sailors guided their ships through the dark using ",
+  "date": "2026-12-18T02:53:13.142937+00:00"
  }
 ]
