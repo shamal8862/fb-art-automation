@@ -2820,5 +2820,33 @@
   "status": "posted",
   "video_id": "2413775426062339",
   "ig_media_id": "18387643465243108"
+ },
+ {
+  "title": "Benjamin Franklin",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-18T17:53:32.389769+00:00"
+ },
+ {
+  "title": "Loch Ness Monster",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Skeptics note that water beast stories were extremely common",
+  "date": "2026-12-18T17:57:46.262908+00:00"
+ },
+ {
+  "title": "Ada Lovelace",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-18T18:05:03.290717+00:00"
+ },
+ {
+  "title": "Robin Hood",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Before he was a noble lord, Robin Hood was something entirel",
+  "date": "2026-12-18T18:05:26.669620+00:00"
  }
 ]
