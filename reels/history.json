@@ -2891,5 +2891,27 @@
   "status": "posted",
   "video_id": "2607519219717545",
   "ig_media_id": "18064685195805348"
+ },
+ {
+  "title": "Phaistos Disc",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In 1908, an Italian archaeologist uncovered a strange clay d",
+  "date": "2026-12-19T10:37:35.453687+00:00"
+ },
+ {
+  "title": "High-heeled shoe",
+  "pillar": "origin",
+  "art": [
+   "File:Lf-4.jpeg",
+   "File:Shah Namah, the Persian Epic of the Kings Wellcome L0035152.jpg",
+   "File:Louis XIV, King of France, after Lefebvre - Les collections du château de Versailles.jpg",
+   "File:Chaussures - Historical footwear, shoes, boots, sandals, etc Public domain book illustration from French encyclopedia Larousse du XXème siècle 1932.jpg",
+   "File:IlkhanidHorseArcher.jpg"
+  ],
+  "date": "2026-12-19T10:46:21.206829+00:00",
+  "status": "posted",
+  "video_id": "2906316163087853",
+  "ig_media_id": "17896895271619828"
  }
 ]
