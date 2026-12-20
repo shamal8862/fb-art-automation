@@ -2928,5 +2928,33 @@
   "status": "posted",
   "video_id": "1221530453727505",
   "ig_media_id": "18108206447168287"
+ },
+ {
+  "title": "Library of Alexandria",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Official scribes copied the texts, returning the copies to t",
+  "date": "2026-12-20T05:23:03.493150+00:00"
+ },
+ {
+  "title": "Handshake",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: One of the earliest depictions is a ninth-century BC Assyria",
+  "date": "2026-12-20T05:30:51.373872+00:00"
+ },
+ {
+  "title": "Pegasus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: When the Gorgon Medusa was slain, an extraordinary creature ",
+  "date": "2026-12-20T05:32:24.983117+00:00"
+ },
+ {
+  "title": "Colossus of Rhodes",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: But just fifty-four years later, a violent earthquake snappe",
+  "date": "2026-12-20T05:37:21.450669+00:00"
  }
 ]
