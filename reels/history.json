@@ -3014,5 +3014,26 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-20T17:51:26.556027+00:00"
+ },
+ {
+  "title": "Changeling",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: What if the baby resting in the cradle was not human at all?",
+  "date": "2026-12-20T18:32:07.399289+00:00"
+ },
+ {
+  "title": "Domesday Book",
+  "pillar": "history",
+  "art": [
+   "File:Ramsey Benedictional.png",
+   "File:Carimes and Lentius writing their narrative of the harrowing of hell; Christ harrowing hell (f. 120) Cropped.jpg",
+   "File:Coventry-mystery-pageant-thomas-sharp-david-gee-1825.jpg",
+   "File:Medieval rulers from Illustrierte Weltgeschichte by Otto von Corvin.jpg",
+   "File:Malbork (DerHexer) 2010-07-14 293.jpg"
+  ],
+  "date": "2026-12-20T18:40:22.368819+00:00",
+  "status": "posted",
+  "video_id": "1874201910369861"
  }
 ]
