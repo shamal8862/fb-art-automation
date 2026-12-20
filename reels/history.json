@@ -2986,5 +2986,33 @@
   "status": "posted",
   "video_id": "2299552197289005",
   "ig_media_id": "17965590831263610"
+ },
+ {
+  "title": "Salute",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: By 1745, a British order book instructed soldiers to clap th",
+  "date": "2026-12-20T17:27:56.643015+00:00"
+ },
+ {
+  "title": "Terracotta Army",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Beyond the military ranks, archaeologists uncovered terracot",
+  "date": "2026-12-20T17:34:08.242092+00:00"
+ },
+ {
+  "title": "Charles Boycott",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Boycott wrote to The Times newspaper, transforming his local",
+  "date": "2026-12-20T17:44:21.211681+00:00"
+ },
+ {
+  "title": "Magna Carta",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-20T17:51:26.556027+00:00"
  }
 ]
