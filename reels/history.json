@@ -3089,5 +3089,33 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-21T10:40:55.407022+00:00"
+ },
+ {
+  "title": "Salem witch trials",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-21T18:36:52.053629+00:00"
+ },
+ {
+  "title": "Wild Hunt",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: According to legend, a mythological figure guides a ghostly ",
+  "date": "2026-12-21T18:43:48.677726+00:00"
+ },
+ {
+  "title": "Trial by ordeal",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine proving your innocence by holding red-hot iron.",
+  "date": "2026-12-21T18:47:54.349580+00:00"
+ },
+ {
+  "title": "Golem",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-21T18:47:58.100102+00:00"
  }
 ]
