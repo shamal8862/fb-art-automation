@@ -3061,5 +3061,33 @@
   "video_id": "1862072964828795",
   "ig_attempts": 1,
   "ig_media_id": "18044027477651197"
+ },
+ {
+  "title": "Tollund Man",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-21T10:31:10.229905+00:00"
+ },
+ {
+  "title": "Guillotine",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: According to legend, King Louis XVI suggested the use of an ",
+  "date": "2026-12-21T10:36:56.521824+00:00"
+ },
+ {
+  "title": "Phoenix (mythology)",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine a legendary bird that cyclically regenerates by risi",
+  "date": "2026-12-21T10:40:49.890462+00:00"
+ },
+ {
+  "title": "Fairy ring",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-21T10:40:55.407022+00:00"
  }
 ]
