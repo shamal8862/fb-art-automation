@@ -3117,5 +3117,41 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-21T18:47:58.100102+00:00"
+ },
+ {
+  "title": "Étienne de Silhouette",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Have you ever wondered why we call a dark shadow portrait a ",
+  "date": "2026-12-21T21:22:05.701103+00:00"
+ },
+ {
+  "title": "Daedalus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Can genius ever become a curse?",
+  "date": "2026-12-21T21:26:03.747694+00:00"
+ },
+ {
+  "title": "Duel",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-21T21:26:08.688504+00:00"
+ },
+ {
+  "title": "Baba Yaga",
+  "pillar": "myth",
+  "art": [
+   "File:Szopka (Or-Ot) p0025.jpg",
+   "File:Page 52 illustration in The Red Fairy Book.png",
+   "File:Russian Wonder Tales 081.jpg",
+   "File:The little house turns. Illustration by Cecile Walton, 1920..jpg",
+   "File:Accademia Albertina di Belle Arti di Torino - bozzetto per Quadri di un'esposizione di Modest Petrovič Musorgskij - Capanna di Baba Yaga (1975) - Archivio Storico Teatro Regio Torino WIKITRT0190.jpg"
+  ],
+  "date": "2026-12-21T21:33:05.988841+00:00",
+  "status": "posted",
+  "video_id": "3341242642743071",
+  "ig_media_id": "17984536133915859"
  }
 ]
