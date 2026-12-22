@@ -3153,5 +3153,33 @@
   "status": "posted",
   "video_id": "3341242642743071",
   "ig_media_id": "17984536133915859"
+ },
+ {
+  "title": "Bread and circuses",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-22T02:34:12.990306+00:00"
+ },
+ {
+  "title": "Pied Piper of Hamelin",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: The plague of rodents was only added centuries later, in fif",
+  "date": "2026-12-22T02:39:04.887817+00:00"
+ },
+ {
+  "title": "Roman roads",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine an empire bound together by over two hundred and fif",
+  "date": "2026-12-22T02:41:56.743005+00:00"
+ },
+ {
+  "title": "Flying Dutchman",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-22T02:44:26.907459+00:00"
  }
 ]
