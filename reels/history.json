@@ -3181,5 +3181,33 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-22T02:44:26.907459+00:00"
+ },
+ {
+  "title": "Pheidippides",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Centuries later, the writer Lucian claimed Pheidippides ran ",
+  "date": "2026-12-22T06:51:08.236313+00:00"
+ },
+ {
+  "title": "Theseus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Before he ever faced the Minotaur, a young hero named Theseu",
+  "date": "2026-12-22T06:51:30.941500+00:00"
+ },
+ {
+  "title": "Greek fire",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: According to chroniclers, an artificer named Kallinikos deve",
+  "date": "2026-12-22T06:52:32.954447+00:00"
+ },
+ {
+  "title": "El Dorado",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: We often imagine El Dorado as a lost city of solid gold.",
+  "date": "2026-12-22T06:53:10.068295+00:00"
  }
 ]
