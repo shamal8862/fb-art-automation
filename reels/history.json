@@ -3377,5 +3377,33 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-23T10:36:38.669077+00:00"
+ },
+ {
+  "title": "Names of the days of the week",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Ever wonder why your working week is secretly run by ancient",
+  "date": "2026-12-23T18:32:53.057700+00:00"
+ },
+ {
+  "title": "Styx",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: To the ancient Greeks, an oath sworn by the River Styx was u",
+  "date": "2026-12-23T18:33:21.321631+00:00"
+ },
+ {
+  "title": "Tarrare",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In eighteenth-century France lived a young man whose ravenou",
+  "date": "2026-12-23T18:35:19.049937+00:00"
+ },
+ {
+  "title": "La Llorona",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: If you wander near a river at night, beware a mournful wail ",
+  "date": "2026-12-23T18:36:39.988289+00:00"
  }
 ]
