@@ -3349,5 +3349,33 @@
   "status": "skipped",
   "reason": "no suitable art for: Depicted with one human foot and one goat hoof, he thrashes ",
   "date": "2026-12-23T06:24:31.313447+00:00"
+ },
+ {
+  "title": "Carnac stones",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-23T10:33:11.911429+00:00"
+ },
+ {
+  "title": "Vulcan (mythology)",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: His oldest shrine in Rome, known as the Vulcanal, sat outsid",
+  "date": "2026-12-23T10:34:18.804435+00:00"
+ },
+ {
+  "title": "Charon",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-23T10:34:26.039025+00:00"
+ },
+ {
+  "title": "Ravens of the Tower of London",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-23T10:36:38.669077+00:00"
  }
 ]
