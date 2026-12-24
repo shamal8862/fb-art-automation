@@ -3433,5 +3433,33 @@
   "status": "skipped",
   "reason": "no suitable art for: Have you ever wondered where the word nemesis actually comes",
   "date": "2026-12-23T19:18:35.617586+00:00"
+ },
+ {
+  "title": "Tanganyika laughter epidemic",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-24T02:37:06.028004+00:00"
+ },
+ {
+  "title": "Anansi",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: In West Africa, the trickster spider Anansi once tried to ho",
+  "date": "2026-12-24T02:38:30.656850+00:00"
+ },
+ {
+  "title": "Jinn",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-24T02:41:51.590526+00:00"
+ },
+ {
+  "title": "Aladdin",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: You likely know Aladdin from ancient folklore, but his story",
+  "date": "2026-12-24T02:43:14.112552+00:00"
  }
 ]
