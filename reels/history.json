@@ -3517,5 +3517,34 @@
   "status": "skipped",
   "reason": "no suitable art for: When an apprentice broke in to steal it, Chang'e swallowed b",
   "date": "2026-12-24T10:42:37.781457+00:00"
+ },
+ {
+  "title": "Moon rabbit",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Look closely at the full moon, and you might spot a rabbit g",
+  "date": "2026-12-24T18:31:26.762701+00:00"
+ },
+ {
+  "title": "Fountain of Youth",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine a magical spring that could instantly restore your l",
+  "date": "2026-12-24T18:32:20.697741+00:00"
+ },
+ {
+  "title": "Prester John",
+  "pillar": "myth",
+  "art": [
+   "File:Voyage Gênes Marot Louis XII.jpg",
+   "File:Manuel I, Maria and Alexios II (Vat.gr.1851 folio 7r).jpg",
+   "File:Le grand Negus ou préte-Ian, XVIII secolo – BEIC IE8940639.jpg",
+   "File:DiezAlbumsMountedArchers.jpg",
+   "File:Historie om Jon Præst. Titelblad - 1510.jpg"
+  ],
+  "date": "2026-12-24T18:36:15.251252+00:00",
+  "status": "posted",
+  "video_id": "2962227034153436",
+  "ig_media_id": "18122078669040388"
  }
 ]
