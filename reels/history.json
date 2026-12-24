@@ -3461,5 +3461,33 @@
   "status": "skipped",
   "reason": "no suitable art for: You likely know Aladdin from ancient folklore, but his story",
   "date": "2026-12-24T02:43:14.112552+00:00"
+ },
+ {
+  "title": "Sinbad the Sailor",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "script failed fact-check three times",
+  "date": "2026-12-24T06:30:37.817134+00:00"
+ },
+ {
+  "title": "Roc (mythology)",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: What if a bird was so vast it carried off whole elephants fo",
+  "date": "2026-12-24T06:32:01.518185+00:00"
+ },
+ {
+  "title": "Garuda",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: When Garuda finally emerged, his mother's captors made a ste",
+  "date": "2026-12-24T06:33:51.520906+00:00"
+ },
+ {
+  "title": "Sun Wukong",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: He leapt through a waterfall to claim a hidden cave, declari",
+  "date": "2026-12-24T06:38:14.262744+00:00"
  }
 ]
