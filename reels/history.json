@@ -3489,5 +3489,33 @@
   "status": "skipped",
   "reason": "no suitable art for: He leapt through a waterfall to claim a hidden cave, declari",
   "date": "2026-12-24T06:38:14.262744+00:00"
+ },
+ {
+  "title": "Romulus and Remus",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Long before Rome ruled an empire, two abandoned baby boys we",
+  "date": "2026-12-24T10:31:57.708816+00:00"
+ },
+ {
+  "title": "London Beer Flood",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-24T10:32:29.089915+00:00"
+ },
+ {
+  "title": "Umbrella",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: When Francis Beehler opened America's first umbrella factory",
+  "date": "2026-12-24T10:39:06.686721+00:00"
+ },
+ {
+  "title": "Chang'e",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: When an apprentice broke in to steal it, Chang'e swallowed b",
+  "date": "2026-12-24T10:42:37.781457+00:00"
  }
 ]
