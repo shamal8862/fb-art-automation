@@ -3590,5 +3590,33 @@
   "status": "posted",
   "video_id": "1183980607377234",
   "ig_media_id": "18121156550185666"
+ },
+ {
+  "title": "Pyramus and Thisbe",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Ever wondered why mulberries are such a deep, dark red?",
+  "date": "2026-12-25T18:31:43.551486+00:00"
+ },
+ {
+  "title": "South Sea Company",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In 1711, a new British company made a promise that enchanted",
+  "date": "2026-12-25T18:36:11.379269+00:00"
+ },
+ {
+  "title": "Vampire",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Long before modern fiction created the charismatic vampire, ",
+  "date": "2026-12-25T18:36:46.401312+00:00"
+ },
+ {
+  "title": "Werewolf",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Before cinema gave us full moons, ancient storytellers spoke",
+  "date": "2026-12-25T18:37:30.538899+00:00"
  }
 ]
