@@ -3546,5 +3546,33 @@
   "status": "posted",
   "video_id": "2962227034153436",
   "ig_media_id": "18122078669040388"
+ },
+ {
+  "title": "Halifax Explosion",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Sparks ignited leaking fuel, and as thick black smoke filled",
+  "date": "2026-12-25T02:37:42.342466+00:00"
+ },
+ {
+  "title": "Fork",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: You might take your simple dinner fork for granted, but eati",
+  "date": "2026-12-25T02:38:26.631556+00:00"
+ },
+ {
+  "title": "Cupid and Psyche",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: A jealous goddess once commanded her son to punish a mortal,",
+  "date": "2026-12-25T02:39:15.924550+00:00"
+ },
+ {
+  "title": "Darien scheme",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine wagering a fifth of your nation's entire wealth on a",
+  "date": "2026-12-25T02:42:47.335859+00:00"
  }
 ]
