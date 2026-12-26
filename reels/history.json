@@ -3698,5 +3698,33 @@
   "status": "posted",
   "video_id": "1114144954981183",
   "ig_media_id": "18154746109559905"
+ },
+ {
+  "title": "Unicorn",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: We often picture the unicorn as a gentle white horse with a ",
+  "date": "2026-12-26T17:47:40.801062+00:00"
+ },
+ {
+  "title": "Basilisk",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Legend claimed its venom could travel up a spear to kill bot",
+  "date": "2026-12-26T17:50:57.513937+00:00"
+ },
+ {
+  "title": "Griffin",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine combining the king of beasts with the king of birds.",
+  "date": "2026-12-26T17:52:08.615007+00:00"
+ },
+ {
+  "title": "Manticore",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-26T17:52:45.940399+00:00"
  }
 ]
