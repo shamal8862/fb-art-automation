@@ -3726,5 +3726,33 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-26T17:52:45.940399+00:00"
+ },
+ {
+  "title": "Sea serpent",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Terrified sailors often threw paddles or shovels overboard, ",
+  "date": "2026-12-26T18:38:17.427567+00:00"
+ },
+ {
+  "title": "Nidhogg",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Deep beneath the world tree of Norse mythology lurks a myste",
+  "date": "2026-12-26T18:39:26.857235+00:00"
+ },
+ {
+  "title": "Beowulf",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Remarkably, this foundational Old English poem survives in a",
+  "date": "2026-12-26T18:55:36.431299+00:00"
+ },
+ {
+  "title": "Grendel",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-26T18:56:44.675256+00:00"
  }
 ]
