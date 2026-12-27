@@ -3754,5 +3754,33 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-26T18:56:44.675256+00:00"
+ },
+ {
+  "title": "Tristan and Iseult",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: A single accidental sip of a potion bound two medieval lover",
+  "date": "2026-12-27T02:31:59.241234+00:00"
+ },
+ {
+  "title": "Phaethon",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: In ancient Greek mythology, a young boy once set the Earth a",
+  "date": "2026-12-27T02:34:31.319201+00:00"
+ },
+ {
+  "title": "Deucalion",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: For nine days, torrents washed over coastal plains and footh",
+  "date": "2026-12-27T02:41:46.039520+00:00"
+ },
+ {
+  "title": "Cú Chulainn",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: How did a young boy in Irish mythology earn the name of a fi",
+  "date": "2026-12-27T02:45:36.992436+00:00"
  }
 ]
