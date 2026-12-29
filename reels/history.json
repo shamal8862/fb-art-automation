@@ -4062,5 +4062,33 @@
   "status": "skipped",
   "reason": "no suitable art for: Imagine a winter so bitter that roaring fires and heavy furs",
   "date": "2026-12-29T02:46:15.332278+00:00"
+ },
+ {
+  "title": "Hypatia",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-29T07:29:04.987382+00:00"
+ },
+ {
+  "title": "Sundial",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: By 240 BC, Eratosthenes used an obelisk and a water well to ",
+  "date": "2026-12-29T07:35:03.352239+00:00"
+ },
+ {
+  "title": "Penelope",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: According to legend, the famous queen Penelope was named aft",
+  "date": "2026-12-29T07:37:22.935462+00:00"
+ },
+ {
+  "title": "Eureka (word)",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Historians note this story first appeared in writing two cen",
+  "date": "2026-12-29T07:40:23.041329+00:00"
  }
 ]
