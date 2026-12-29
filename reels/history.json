@@ -4090,5 +4090,33 @@
   "status": "skipped",
   "reason": "no suitable art for: Historians note this story first appeared in writing two cen",
   "date": "2026-12-29T07:40:23.041329+00:00"
+ },
+ {
+  "title": "Great Fire of Meireki",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-29T10:31:15.737603+00:00"
+ },
+ {
+  "title": "Eruption of Mount Vesuvius in 79 AD",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Then, in the early afternoon, the volcano exploded, hurling ",
+  "date": "2026-12-29T10:36:15.308807+00:00"
+ },
+ {
+  "title": "Sideburns",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Yet through a nineteenth-century corruption of everyday lang",
+  "date": "2026-12-29T10:41:04.578391+00:00"
+ },
+ {
+  "title": "Claddagh ring",
+  "pillar": "origin",
+  "status": "skipped",
+  "reason": "no suitable art for: Have you ever wondered about the origins of the famous Irish",
+  "date": "2026-12-29T10:41:30.269032+00:00"
  }
 ]
