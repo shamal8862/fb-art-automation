@@ -4286,5 +4286,33 @@
   "status": "skipped",
   "reason": "no suitable art for: They attached a metallic house key to a wet hemp string, hol",
   "date": "2026-12-30T19:51:19.420832+00:00"
+ },
+ {
+  "title": "Kintarō",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: With no other children around, he befriended the forest anim",
+  "date": "2026-12-31T02:35:41.740352+00:00"
+ },
+ {
+  "title": "Leshy",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: If you ever feel lost in a Slavic forest, watch your step.",
+  "date": "2026-12-31T02:41:42.840350+00:00"
+ },
+ {
+  "title": "Firebird (Slavic folklore)",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: A single shed feather can light a large room if left unconce",
+  "date": "2026-12-31T02:42:59.543519+00:00"
+ },
+ {
+  "title": "Simurgh",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-31T02:47:06.955281+00:00"
  }
 ]
