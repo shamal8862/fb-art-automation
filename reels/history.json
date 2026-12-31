@@ -4314,5 +4314,33 @@
   "status": "skipped",
   "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "date": "2026-12-31T02:47:06.955281+00:00"
+ },
+ {
+  "title": "Momotarō",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: As he grew, he shared his millet dumplings with a talking do",
+  "date": "2026-12-31T06:49:04.244822+00:00"
+ },
+ {
+  "title": "Pangu",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Before the universe had any shape at all, there was only a v",
+  "date": "2026-12-31T06:49:20.877003+00:00"
+ },
+ {
+  "title": "Sedna (mythology)",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "no suitable art for: Deep beneath the ocean lies a powerful spirit who rules the ",
+  "date": "2026-12-31T06:50:08.213182+00:00"
+ },
+ {
+  "title": "Norns",
+  "pillar": "myth",
+  "status": "skipped",
+  "reason": "Gemini failed on all models/keys: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "date": "2026-12-31T06:50:40.384706+00:00"
  }
 ]
