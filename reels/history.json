@@ -4471,5 +4471,33 @@
   "status": "posted",
   "video_id": "1154080073925805",
   "ig_media_id": "18041568392885909"
+ },
+ {
+  "title": "The Crystal Palace",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: In 1850, London needed a grand hall for the Great Exhibition",
+  "date": "2027-01-01T18:31:51.202776+00:00"
+ },
+ {
+  "title": "Montgolfier brothers",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Imagine taking to the skies in a floating craft inspired by ",
+  "date": "2027-01-01T18:32:38.543033+00:00"
+ },
+ {
+  "title": "Sarah Winchester",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Popular rumor claims a famous California mansion was built s",
+  "date": "2027-01-01T18:33:49.645411+00:00"
+ },
+ {
+  "title": "SS Baychimo",
+  "pillar": "history",
+  "status": "skipped",
+  "reason": "no suitable art for: Could an abandoned cargo ship sail the Arctic seas all by he",
+  "date": "2027-01-01T18:34:38.113242+00:00"
  }
 ]
